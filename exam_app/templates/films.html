@@ -1,0 +1,22 @@
+{extends 'base.html' %}
+
+{% block title %}ფილმები{% endblock %}
+
+{% block content %}
+<h2>ჩემი საყვარელი ფილმები</h2>
+<ul>
+    {% for movie in movies %}
+        <li>
+            {{ movie.name }} — IMB: {{ movie.imdb }}<br>
+            {% if movie.imb > 8 %}
+                <b>კარგი ფილმია</b>
+            {% else %}
+                სტანდარტული ფილმი
+            {% endif %}
+        </li>
+        <hr>
+    {% endfor %}
+</ul>
+
+<a href="{% url 'home' %}"><button>უკან დაბრუნება</button></a>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+
+{% block title %}მთავარი გვერდი{% endblock %}
+
+{% block content %}
+<h2>მოგესალმებით ჩემს Django საიტზე!</h2>
+<a href="{% url 'films' %}">
+    <button>გადადი ფილმების გვერდზე</button>
+</a>
+{% endblock %}
